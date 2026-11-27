@@ -34,13 +34,19 @@ Projet en deux parties : un notebook Python (préparation, K-Means, ACP) et un r
 
 Projet au format **PBIP** (`fifa-player-clustering.pbip`), versionné en TMDL et PBIR. Trois pages : profils (KPI, effectifs, statistiques moyennes), carte ACP avec les meilleurs joueurs du profil sélectionné, et table des joueurs avec la marge de progression (potentiel − note). Filtres synchronisés par profil et nationalité.
 
+![Page Profils](img/powerbi-profils.png)
+
+| Carte ACP | Joueurs et potentiel |
+|---|---|
+| ![Carte ACP](img/powerbi-carte-acp.png) | ![Joueurs](img/powerbi-joueurs.png) |
+
 Les données sont lues directement depuis ce dépôt (paramètre `DataUrl`) : ouvrir le `.pbip` et cliquer sur **Actualiser** suffit, sur n'importe quel PC.
 
 ## Limites
 
 - Séparation modérée entre groupes : beaucoup de joueurs sont polyvalents.
 - Six statistiques seulement : les sous-statistiques FIFA (interceptions, centres, finition…) permettraient d'aller plus loin, par exemple pour séparer un milieu récupérateur d'un meneur de jeu.
-- Dédoublonnage sans identifiant joueur (nom, nationalité, club, âge).
+- Dédoublonnage sans identifiant joueur (nom, nationalité, club, âge) : un joueur transféré en cours de saison reste en double (Cristiano Ronaldo, Manchester United puis Al Nassr).
 
 ## Structure
 
