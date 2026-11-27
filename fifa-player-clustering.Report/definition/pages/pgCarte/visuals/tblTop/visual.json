@@ -57,20 +57,6 @@
               },
               "queryRef": "joueurs_fifa.Note",
               "nativeQueryRef": "Note"
-            },
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "joueurs_fifa"
-                    }
-                  },
-                  "Property": "Club"
-                }
-              },
-              "queryRef": "joueurs_fifa.Club",
-              "nativeQueryRef": "Club"
             }
           ]
         }

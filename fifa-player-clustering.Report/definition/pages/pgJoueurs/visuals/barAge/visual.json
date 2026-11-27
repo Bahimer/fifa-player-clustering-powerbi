@@ -2,10 +2,10 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "barAge",
   "position": {
-    "x": 788,
+    "x": 728,
     "y": 400,
     "z": 102,
-    "width": 476,
+    "width": 536,
     "height": 304,
     "tabOrder": 102
   },
@@ -86,6 +86,34 @@
               "expr": {
                 "Literal": {
                   "Value": "'Âge moyen par profil'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "objects": {
+      "categoryAxis": [
+        {
+          "properties": {
+            "showAxisTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "valueAxis": [
+        {
+          "properties": {
+            "showAxisTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }

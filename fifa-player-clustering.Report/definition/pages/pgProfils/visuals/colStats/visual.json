@@ -2,10 +2,10 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
   "name": "colStats",
   "position": {
-    "x": 428,
+    "x": 508,
     "y": 204,
     "z": 101,
-    "width": 836,
+    "width": 756,
     "height": 500,
     "tabOrder": 101
   },
@@ -144,6 +144,34 @@
               "expr": {
                 "Literal": {
                   "Value": "'Statistiques moyennes par profil'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "objects": {
+      "categoryAxis": [
+        {
+          "properties": {
+            "showAxisTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "valueAxis": [
+        {
+          "properties": {
+            "showAxisTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }
