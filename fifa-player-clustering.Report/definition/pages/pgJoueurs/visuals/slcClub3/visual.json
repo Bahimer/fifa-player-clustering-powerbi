@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "slcClub3",
+  "position": {
+    "x": 1064,
+    "y": 12,
+    "z": 9002,
+    "width": 200,
+    "height": 64,
+    "tabOrder": 9002
+  },
+  "visual": {
+    "visualType": "slicer",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "joueurs_fifa"
+                    }
+                  },
+                  "Property": "Club"
+                }
+              },
+              "queryRef": "joueurs_fifa.Club",
+              "nativeQueryRef": "Club",
+              "displayName": "Club",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "data": [
+        {
+          "properties": {
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Dropdown'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "syncGroup": {
+      "groupName": "Club",
+      "fieldChanges": true,
+      "filterChanges": true
+    }
+  }
+}

@@ -1,0 +1,204 @@
+table joueurs_fifa
+	lineageTag: 46a80d99-b770-44f5-b0f4-12c32e07e2ee
+
+	measure 'Joueurs' = COUNTROWS(joueurs_fifa)
+		formatString: #,0
+		lineageTag: 9ba94dbb-3cf1-4cf9-8d50-80c3ef6b238b
+
+	measure 'Note moyenne' = AVERAGE(joueurs_fifa[Note])
+		formatString: 0.0
+		lineageTag: 751b23b6-2743-4d9a-b7ff-2527d8db1f4c
+
+	measure 'Potentiel moyen' = AVERAGE(joueurs_fifa[Potentiel])
+		formatString: 0.0
+		lineageTag: 8f81592c-df7d-4af7-9a06-f63c3edda73f
+
+	measure 'Âge moyen' = AVERAGE(joueurs_fifa[Âge])
+		formatString: 0.0
+		lineageTag: e98a57b9-223c-4148-b96d-af1c4312f35e
+
+	measure 'Marge de progression' = [Potentiel moyen] - [Note moyenne]
+		formatString: +0.0;-0.0;0.0
+		lineageTag: 046603e6-6473-4aae-a61b-8ea966503a20
+
+	measure 'Part des joueurs' = DIVIDE([Joueurs], CALCULATE([Joueurs], ALL(joueurs_fifa[Profil])))
+		formatString: 0.0 %
+		lineageTag: 668cccef-4455-4393-a648-9457f0f7bec4
+
+	measure 'Vitesse' = AVERAGE(joueurs_fifa[Vitesse])
+		formatString: 0.0
+		lineageTag: 43356e7a-f8f0-4637-a184-be111e129c6a
+
+	measure 'Tir' = AVERAGE(joueurs_fifa[Tir])
+		formatString: 0.0
+		lineageTag: 0ccec0df-0da1-4359-94ab-fb08c2e0d4e1
+
+	measure 'Passe' = AVERAGE(joueurs_fifa[Passe])
+		formatString: 0.0
+		lineageTag: 2b50dabc-8da1-46ac-834a-0d3a97fb45ed
+
+	measure 'Dribble' = AVERAGE(joueurs_fifa[Dribble])
+		formatString: 0.0
+		lineageTag: a4d3eae7-55e9-43b1-b9ea-2c19fb20da3b
+
+	measure 'Défense' = AVERAGE(joueurs_fifa[Défense])
+		formatString: 0.0
+		lineageTag: 106e5d43-8dd8-4902-89b0-82a7f5056f61
+
+	measure 'Physique' = AVERAGE(joueurs_fifa[Physique])
+		formatString: 0.0
+		lineageTag: f2e85b57-0639-4f62-9cbd-e9b75dcef8f4
+
+	column 'Joueur'
+		dataType: string
+		lineageTag: 66a9438c-6a34-4a31-b56d-f8d88513fa10
+		summarizeBy: none
+		sourceColumn: short_name
+
+		annotation SummarizationSetBy = User
+
+	column 'Âge'
+		dataType: int64
+		formatString: 0
+		lineageTag: 284503f8-09b6-4392-ae2f-29a314d25bc6
+		summarizeBy: none
+		sourceColumn: age
+
+		annotation SummarizationSetBy = User
+
+	column 'Nationalité'
+		dataType: string
+		lineageTag: 3e9ed09e-b786-475d-986c-ed49eb692025
+		summarizeBy: none
+		sourceColumn: nationality_name
+
+		annotation SummarizationSetBy = User
+
+	column 'Club'
+		dataType: string
+		lineageTag: 21f52905-cc78-434a-b520-f354793af645
+		summarizeBy: none
+		sourceColumn: club_name
+
+		annotation SummarizationSetBy = User
+
+	column 'Postes'
+		dataType: string
+		lineageTag: 6d6a4908-ace7-4ccc-8e25-80f3f7d5a831
+		summarizeBy: none
+		sourceColumn: player_positions
+
+		annotation SummarizationSetBy = User
+
+	column 'Note'
+		dataType: int64
+		formatString: 0
+		lineageTag: ee68d921-ffaa-4dcd-8f77-e44e92628143
+		summarizeBy: none
+		sourceColumn: overall
+
+		annotation SummarizationSetBy = User
+
+	column 'Potentiel'
+		dataType: int64
+		formatString: 0
+		lineageTag: aa224b7a-218a-45a5-a538-5bd19abb4348
+		summarizeBy: none
+		sourceColumn: potential
+
+		annotation SummarizationSetBy = User
+
+	column 'Vitesse'
+		dataType: double
+		lineageTag: e6f9046c-a24f-490e-9a5a-34e944d0083d
+		summarizeBy: none
+		sourceColumn: pace
+
+		annotation SummarizationSetBy = User
+
+	column 'Tir'
+		dataType: double
+		lineageTag: 804a87c0-a5d2-4548-bab0-a7ffafdd8f2e
+		summarizeBy: none
+		sourceColumn: shooting
+
+		annotation SummarizationSetBy = User
+
+	column 'Passe'
+		dataType: double
+		lineageTag: 18e36a23-3ff2-4d47-8281-1d0620690165
+		summarizeBy: none
+		sourceColumn: passing
+
+		annotation SummarizationSetBy = User
+
+	column 'Dribble'
+		dataType: double
+		lineageTag: 23cb0b2d-d7b6-4095-8aaa-88200b7271ad
+		summarizeBy: none
+		sourceColumn: dribbling
+
+		annotation SummarizationSetBy = User
+
+	column 'Défense'
+		dataType: double
+		lineageTag: a5748a94-1abb-447a-9631-5c6fdce107fc
+		summarizeBy: none
+		sourceColumn: defending
+
+		annotation SummarizationSetBy = User
+
+	column 'Physique'
+		dataType: double
+		lineageTag: edf59da6-c352-4f59-a74c-ab170075e94b
+		summarizeBy: none
+		sourceColumn: physic
+
+		annotation SummarizationSetBy = User
+
+	column 'Cluster'
+		dataType: int64
+		formatString: 0
+		lineageTag: 2d4a3ff8-0cc6-4194-8932-61591c420687
+		summarizeBy: none
+		sourceColumn: cluster
+
+		annotation SummarizationSetBy = User
+
+	column 'Axe ACP 1'
+		dataType: double
+		lineageTag: 001da7c8-056f-408e-84a7-954fe8507d08
+		summarizeBy: none
+		sourceColumn: pca_1
+
+		annotation SummarizationSetBy = User
+
+	column 'Axe ACP 2'
+		dataType: double
+		lineageTag: 62eab825-0fca-4c3a-92e5-a553f0ec85e5
+		summarizeBy: none
+		sourceColumn: pca_2
+
+		annotation SummarizationSetBy = User
+
+	column 'Profil'
+		dataType: string
+		lineageTag: a719732f-464c-4475-bc24-3bb16f461ef3
+		summarizeBy: none
+		sourceColumn: profil
+
+		annotation SummarizationSetBy = User
+
+	partition joueurs_fifa = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(Web.Contents(DataUrl), [Delimiter=",", Columns=17, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Entetes = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Types = Table.TransformColumnTypes(Entetes, {{"short_name", type text}, {"age", Int64.Type}, {"nationality_name", type text}, {"club_name", type text}, {"player_positions", type text}, {"overall", Int64.Type}, {"potential", Int64.Type}, {"pace", type number}, {"shooting", type number}, {"passing", type number}, {"dribbling", type number}, {"defending", type number}, {"physic", type number}, {"cluster", Int64.Type}, {"pca_1", type number}, {"pca_2", type number}, {"profil", type text}}, "en-US"),
+				    Renomme = Table.RenameColumns(Types, {{"short_name", "Joueur"}, {"age", "Âge"}, {"nationality_name", "Nationalité"}, {"club_name", "Club"}, {"player_positions", "Postes"}, {"overall", "Note"}, {"potential", "Potentiel"}, {"pace", "Vitesse"}, {"shooting", "Tir"}, {"passing", "Passe"}, {"dribbling", "Dribble"}, {"defending", "Défense"}, {"physic", "Physique"}, {"cluster", "Cluster"}, {"pca_1", "Axe ACP 1"}, {"pca_2", "Axe ACP 2"}, {"profil", "Profil"}})
+				in
+				    Renomme
+
+	annotation PBI_ResultType = Table
+

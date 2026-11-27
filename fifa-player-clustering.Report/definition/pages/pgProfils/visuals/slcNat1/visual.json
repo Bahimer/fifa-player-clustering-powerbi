@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "slcNat1",
+  "position": {
+    "x": 1044,
+    "y": 12,
+    "z": 9001,
+    "width": 220,
+    "height": 64,
+    "tabOrder": 9001
+  },
+  "visual": {
+    "visualType": "slicer",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "joueurs_fifa"
+                    }
+                  },
+                  "Property": "Nationalité"
+                }
+              },
+              "queryRef": "joueurs_fifa.Nationalité",
+              "nativeQueryRef": "Nationalité",
+              "displayName": "Nationalité",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "data": [
+        {
+          "properties": {
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Dropdown'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "syncGroup": {
+      "groupName": "Nat",
+      "fieldChanges": true,
+      "filterChanges": true
+    }
+  }
+}

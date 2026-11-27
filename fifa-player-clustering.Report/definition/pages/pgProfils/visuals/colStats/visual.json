@@ -1,0 +1,149 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "colStats",
+  "position": {
+    "x": 428,
+    "y": 204,
+    "z": 101,
+    "width": 836,
+    "height": 500,
+    "tabOrder": 101
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "joueurs_fifa"
+                    }
+                  },
+                  "Property": "Profil"
+                }
+              },
+              "queryRef": "joueurs_fifa.Profil",
+              "nativeQueryRef": "Profil",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "joueurs_fifa"
+                    }
+                  },
+                  "Property": "Vitesse"
+                }
+              },
+              "queryRef": "joueurs_fifa.Vitesse",
+              "nativeQueryRef": "Vitesse"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "joueurs_fifa"
+                    }
+                  },
+                  "Property": "Tir"
+                }
+              },
+              "queryRef": "joueurs_fifa.Tir",
+              "nativeQueryRef": "Tir"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "joueurs_fifa"
+                    }
+                  },
+                  "Property": "Passe"
+                }
+              },
+              "queryRef": "joueurs_fifa.Passe",
+              "nativeQueryRef": "Passe"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "joueurs_fifa"
+                    }
+                  },
+                  "Property": "Dribble"
+                }
+              },
+              "queryRef": "joueurs_fifa.Dribble",
+              "nativeQueryRef": "Dribble"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "joueurs_fifa"
+                    }
+                  },
+                  "Property": "Défense"
+                }
+              },
+              "queryRef": "joueurs_fifa.Défense",
+              "nativeQueryRef": "Défense"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "joueurs_fifa"
+                    }
+                  },
+                  "Property": "Physique"
+                }
+              },
+              "queryRef": "joueurs_fifa.Physique",
+              "nativeQueryRef": "Physique"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Statistiques moyennes par profil'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

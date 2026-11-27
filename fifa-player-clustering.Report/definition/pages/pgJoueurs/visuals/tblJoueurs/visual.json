@@ -1,0 +1,176 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "tblJoueurs",
+  "position": {
+    "x": 16,
+    "y": 88,
+    "z": 100,
+    "width": 760,
+    "height": 616,
+    "tabOrder": 100
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "joueurs_fifa"
+                    }
+                  },
+                  "Property": "Joueur"
+                }
+              },
+              "queryRef": "joueurs_fifa.Joueur",
+              "nativeQueryRef": "Joueur"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "joueurs_fifa"
+                    }
+                  },
+                  "Property": "Âge"
+                }
+              },
+              "queryRef": "joueurs_fifa.Âge",
+              "nativeQueryRef": "Âge"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "joueurs_fifa"
+                    }
+                  },
+                  "Property": "Nationalité"
+                }
+              },
+              "queryRef": "joueurs_fifa.Nationalité",
+              "nativeQueryRef": "Nationalité"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "joueurs_fifa"
+                    }
+                  },
+                  "Property": "Club"
+                }
+              },
+              "queryRef": "joueurs_fifa.Club",
+              "nativeQueryRef": "Club"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "joueurs_fifa"
+                    }
+                  },
+                  "Property": "Postes"
+                }
+              },
+              "queryRef": "joueurs_fifa.Postes",
+              "nativeQueryRef": "Postes"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "joueurs_fifa"
+                    }
+                  },
+                  "Property": "Profil"
+                }
+              },
+              "queryRef": "joueurs_fifa.Profil",
+              "nativeQueryRef": "Profil"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "joueurs_fifa"
+                    }
+                  },
+                  "Property": "Note"
+                }
+              },
+              "queryRef": "joueurs_fifa.Note",
+              "nativeQueryRef": "Note"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "joueurs_fifa"
+                    }
+                  },
+                  "Property": "Potentiel"
+                }
+              },
+              "queryRef": "joueurs_fifa.Potentiel",
+              "nativeQueryRef": "Potentiel"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "joueurs_fifa"
+                  }
+                },
+                "Property": "Note"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Joueurs'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

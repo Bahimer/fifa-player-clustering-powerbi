@@ -1,0 +1,97 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "barMarge",
+  "position": {
+    "x": 788,
+    "y": 88,
+    "z": 101,
+    "width": 476,
+    "height": 300,
+    "tabOrder": 101
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "joueurs_fifa"
+                    }
+                  },
+                  "Property": "Profil"
+                }
+              },
+              "queryRef": "joueurs_fifa.Profil",
+              "nativeQueryRef": "Profil",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "joueurs_fifa"
+                    }
+                  },
+                  "Property": "Marge de progression"
+                }
+              },
+              "queryRef": "joueurs_fifa.Marge de progression",
+              "nativeQueryRef": "Marge de progression"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "joueurs_fifa"
+                  }
+                },
+                "Property": "Marge de progression"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Marge de progression moyenne (potentiel − note)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

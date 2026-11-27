@@ -1,0 +1,127 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "scatterAcp",
+  "position": {
+    "x": 16,
+    "y": 88,
+    "z": 100,
+    "width": 820,
+    "height": 616,
+    "tabOrder": 100
+  },
+  "visual": {
+    "visualType": "scatterChart",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "joueurs_fifa"
+                    }
+                  },
+                  "Property": "Joueur"
+                }
+              },
+              "queryRef": "joueurs_fifa.Joueur",
+              "nativeQueryRef": "Joueur",
+              "active": true
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "joueurs_fifa"
+                    }
+                  },
+                  "Property": "Profil"
+                }
+              },
+              "queryRef": "joueurs_fifa.Profil",
+              "nativeQueryRef": "Profil"
+            }
+          ]
+        },
+        "X": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "joueurs_fifa"
+                        }
+                      },
+                      "Property": "Axe ACP 1"
+                    }
+                  },
+                  "Function": 1
+                }
+              },
+              "queryRef": "Avg(joueurs_fifa.Axe ACP 1)",
+              "nativeQueryRef": "Axe ACP 1",
+              "displayName": "Axe 1"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "joueurs_fifa"
+                        }
+                      },
+                      "Property": "Axe ACP 2"
+                    }
+                  },
+                  "Function": 1
+                }
+              },
+              "queryRef": "Avg(joueurs_fifa.Axe ACP 2)",
+              "nativeQueryRef": "Axe ACP 2",
+              "displayName": "Axe 2"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Projection des joueurs (ACP)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
