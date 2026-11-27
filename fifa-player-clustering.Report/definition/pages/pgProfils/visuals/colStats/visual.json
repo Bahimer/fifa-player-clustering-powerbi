@@ -43,11 +43,12 @@
                       "Entity": "joueurs_fifa"
                     }
                   },
-                  "Property": "Vitesse"
+                  "Property": "Vitesse (moy.)"
                 }
               },
-              "queryRef": "joueurs_fifa.Vitesse",
-              "nativeQueryRef": "Vitesse"
+              "queryRef": "joueurs_fifa.Vitesse (moy.)",
+              "nativeQueryRef": "Vitesse (moy.)",
+              "displayName": "Vitesse"
             },
             {
               "field": {
@@ -57,11 +58,12 @@
                       "Entity": "joueurs_fifa"
                     }
                   },
-                  "Property": "Tir"
+                  "Property": "Tir (moy.)"
                 }
               },
-              "queryRef": "joueurs_fifa.Tir",
-              "nativeQueryRef": "Tir"
+              "queryRef": "joueurs_fifa.Tir (moy.)",
+              "nativeQueryRef": "Tir (moy.)",
+              "displayName": "Tir"
             },
             {
               "field": {
@@ -71,11 +73,12 @@
                       "Entity": "joueurs_fifa"
                     }
                   },
-                  "Property": "Passe"
+                  "Property": "Passe (moy.)"
                 }
               },
-              "queryRef": "joueurs_fifa.Passe",
-              "nativeQueryRef": "Passe"
+              "queryRef": "joueurs_fifa.Passe (moy.)",
+              "nativeQueryRef": "Passe (moy.)",
+              "displayName": "Passe"
             },
             {
               "field": {
@@ -85,11 +88,12 @@
                       "Entity": "joueurs_fifa"
                     }
                   },
-                  "Property": "Dribble"
+                  "Property": "Dribble (moy.)"
                 }
               },
-              "queryRef": "joueurs_fifa.Dribble",
-              "nativeQueryRef": "Dribble"
+              "queryRef": "joueurs_fifa.Dribble (moy.)",
+              "nativeQueryRef": "Dribble (moy.)",
+              "displayName": "Dribble"
             },
             {
               "field": {
@@ -99,11 +103,12 @@
                       "Entity": "joueurs_fifa"
                     }
                   },
-                  "Property": "Défense"
+                  "Property": "Défense (moy.)"
                 }
               },
-              "queryRef": "joueurs_fifa.Défense",
-              "nativeQueryRef": "Défense"
+              "queryRef": "joueurs_fifa.Défense (moy.)",
+              "nativeQueryRef": "Défense (moy.)",
+              "displayName": "Défense"
             },
             {
               "field": {
@@ -113,11 +118,12 @@
                       "Entity": "joueurs_fifa"
                     }
                   },
-                  "Property": "Physique"
+                  "Property": "Physique (moy.)"
                 }
               },
-              "queryRef": "joueurs_fifa.Physique",
-              "nativeQueryRef": "Physique"
+              "queryRef": "joueurs_fifa.Physique (moy.)",
+              "nativeQueryRef": "Physique (moy.)",
+              "displayName": "Physique"
             }
           ]
         }

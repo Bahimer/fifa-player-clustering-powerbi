@@ -1,5 +1,5 @@
 expression DataUrl = "https://raw.githubusercontent.com/Bahimer/fifa-player-clustering-powerbi/main/data/players_with_profiles.csv" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
-	lineageTag: 0372058e-0aed-4bcd-ba38-c2f7143bd893
+	lineageTag: df06efcd-8003-4ee3-bafe-52ad1d8bd4fe
 
 	annotation PBI_ResultType = Text
 

@@ -1,57 +1,57 @@
 table joueurs_fifa
-	lineageTag: 46a80d99-b770-44f5-b0f4-12c32e07e2ee
+	lineageTag: edeb8762-757e-48c2-b502-0b31f4c81fbd
 
 	measure 'Joueurs' = COUNTROWS(joueurs_fifa)
 		formatString: #,0
-		lineageTag: 9ba94dbb-3cf1-4cf9-8d50-80c3ef6b238b
+		lineageTag: 00150b19-fd34-4ca3-9496-dbfc93566bd9
 
 	measure 'Note moyenne' = AVERAGE(joueurs_fifa[Note])
 		formatString: 0.0
-		lineageTag: 751b23b6-2743-4d9a-b7ff-2527d8db1f4c
+		lineageTag: bb5d8665-b491-48c6-bb23-b01683831ee9
 
 	measure 'Potentiel moyen' = AVERAGE(joueurs_fifa[Potentiel])
 		formatString: 0.0
-		lineageTag: 8f81592c-df7d-4af7-9a06-f63c3edda73f
+		lineageTag: 551e31d1-6a3d-4cd1-ad79-b1193826d409
 
 	measure 'Âge moyen' = AVERAGE(joueurs_fifa[Âge])
 		formatString: 0.0
-		lineageTag: e98a57b9-223c-4148-b96d-af1c4312f35e
+		lineageTag: 26c8aac5-7bae-488a-b4ab-527be41e45f0
 
 	measure 'Marge de progression' = [Potentiel moyen] - [Note moyenne]
 		formatString: +0.0;-0.0;0.0
-		lineageTag: 046603e6-6473-4aae-a61b-8ea966503a20
+		lineageTag: 705e81a1-1500-4be9-bab9-c163b3575a2c
 
 	measure 'Part des joueurs' = DIVIDE([Joueurs], CALCULATE([Joueurs], ALL(joueurs_fifa[Profil])))
 		formatString: 0.0 %
-		lineageTag: 668cccef-4455-4393-a648-9457f0f7bec4
+		lineageTag: 348428bd-955b-4656-9ecd-88bb4f4a134a
 
-	measure 'Vitesse' = AVERAGE(joueurs_fifa[Vitesse])
+	measure 'Vitesse (moy.)' = AVERAGE(joueurs_fifa[Vitesse])
 		formatString: 0.0
-		lineageTag: 43356e7a-f8f0-4637-a184-be111e129c6a
+		lineageTag: 63b992f1-6814-4c1a-bd67-49a7ee475014
 
-	measure 'Tir' = AVERAGE(joueurs_fifa[Tir])
+	measure 'Tir (moy.)' = AVERAGE(joueurs_fifa[Tir])
 		formatString: 0.0
-		lineageTag: 0ccec0df-0da1-4359-94ab-fb08c2e0d4e1
+		lineageTag: 3d136d8d-2854-41ec-9c4e-2fb44eef1efa
 
-	measure 'Passe' = AVERAGE(joueurs_fifa[Passe])
+	measure 'Passe (moy.)' = AVERAGE(joueurs_fifa[Passe])
 		formatString: 0.0
-		lineageTag: 2b50dabc-8da1-46ac-834a-0d3a97fb45ed
+		lineageTag: eb5aab5f-5f43-42dc-9179-03396b3b4f12
 
-	measure 'Dribble' = AVERAGE(joueurs_fifa[Dribble])
+	measure 'Dribble (moy.)' = AVERAGE(joueurs_fifa[Dribble])
 		formatString: 0.0
-		lineageTag: a4d3eae7-55e9-43b1-b9ea-2c19fb20da3b
+		lineageTag: ba81c148-701c-495b-9801-33ea358ce658
 
-	measure 'Défense' = AVERAGE(joueurs_fifa[Défense])
+	measure 'Défense (moy.)' = AVERAGE(joueurs_fifa[Défense])
 		formatString: 0.0
-		lineageTag: 106e5d43-8dd8-4902-89b0-82a7f5056f61
+		lineageTag: 4943c831-6308-4393-94bb-21b689fe683f
 
-	measure 'Physique' = AVERAGE(joueurs_fifa[Physique])
+	measure 'Physique (moy.)' = AVERAGE(joueurs_fifa[Physique])
 		formatString: 0.0
-		lineageTag: f2e85b57-0639-4f62-9cbd-e9b75dcef8f4
+		lineageTag: 2eacf0b1-035b-4376-8efa-391934c24e5c
 
 	column 'Joueur'
 		dataType: string
-		lineageTag: 66a9438c-6a34-4a31-b56d-f8d88513fa10
+		lineageTag: 39b85f2f-3174-44cb-a198-4dc0a3f09492
 		summarizeBy: none
 		sourceColumn: short_name
 
@@ -60,7 +60,7 @@ table joueurs_fifa
 	column 'Âge'
 		dataType: int64
 		formatString: 0
-		lineageTag: 284503f8-09b6-4392-ae2f-29a314d25bc6
+		lineageTag: dc1ba74e-6070-4604-9286-c326f455103d
 		summarizeBy: none
 		sourceColumn: age
 
@@ -68,7 +68,7 @@ table joueurs_fifa
 
 	column 'Nationalité'
 		dataType: string
-		lineageTag: 3e9ed09e-b786-475d-986c-ed49eb692025
+		lineageTag: f5aa1efd-6df0-4a97-bdc4-5685c60b31c3
 		summarizeBy: none
 		sourceColumn: nationality_name
 
@@ -76,7 +76,7 @@ table joueurs_fifa
 
 	column 'Club'
 		dataType: string
-		lineageTag: 21f52905-cc78-434a-b520-f354793af645
+		lineageTag: 7f7fe36b-6ecd-4577-8d69-ae301f05e5c1
 		summarizeBy: none
 		sourceColumn: club_name
 
@@ -84,7 +84,7 @@ table joueurs_fifa
 
 	column 'Postes'
 		dataType: string
-		lineageTag: 6d6a4908-ace7-4ccc-8e25-80f3f7d5a831
+		lineageTag: f68a6c33-dca8-41c0-9a87-9445651cbdd7
 		summarizeBy: none
 		sourceColumn: player_positions
 
@@ -93,7 +93,7 @@ table joueurs_fifa
 	column 'Note'
 		dataType: int64
 		formatString: 0
-		lineageTag: ee68d921-ffaa-4dcd-8f77-e44e92628143
+		lineageTag: e4433167-5b6d-4a4b-a09d-1d6e5c020f7f
 		summarizeBy: none
 		sourceColumn: overall
 
@@ -102,7 +102,7 @@ table joueurs_fifa
 	column 'Potentiel'
 		dataType: int64
 		formatString: 0
-		lineageTag: aa224b7a-218a-45a5-a538-5bd19abb4348
+		lineageTag: 84f3612e-648c-4201-a035-af73e2bab09f
 		summarizeBy: none
 		sourceColumn: potential
 
@@ -110,7 +110,7 @@ table joueurs_fifa
 
 	column 'Vitesse'
 		dataType: double
-		lineageTag: e6f9046c-a24f-490e-9a5a-34e944d0083d
+		lineageTag: ff215ca9-7256-470c-8fa6-6a51c18ad59f
 		summarizeBy: none
 		sourceColumn: pace
 
@@ -118,7 +118,7 @@ table joueurs_fifa
 
 	column 'Tir'
 		dataType: double
-		lineageTag: 804a87c0-a5d2-4548-bab0-a7ffafdd8f2e
+		lineageTag: 5c610ab9-b94b-43ae-b3b5-030b49f103a0
 		summarizeBy: none
 		sourceColumn: shooting
 
@@ -126,7 +126,7 @@ table joueurs_fifa
 
 	column 'Passe'
 		dataType: double
-		lineageTag: 18e36a23-3ff2-4d47-8281-1d0620690165
+		lineageTag: 443d6a83-0b1e-494d-bab2-31c407bfa338
 		summarizeBy: none
 		sourceColumn: passing
 
@@ -134,7 +134,7 @@ table joueurs_fifa
 
 	column 'Dribble'
 		dataType: double
-		lineageTag: 23cb0b2d-d7b6-4095-8aaa-88200b7271ad
+		lineageTag: 366782b6-31ce-41d2-84b0-ef01d84e2050
 		summarizeBy: none
 		sourceColumn: dribbling
 
@@ -142,7 +142,7 @@ table joueurs_fifa
 
 	column 'Défense'
 		dataType: double
-		lineageTag: a5748a94-1abb-447a-9631-5c6fdce107fc
+		lineageTag: 022f2487-efa3-4424-bfef-f6d6122f10a7
 		summarizeBy: none
 		sourceColumn: defending
 
@@ -150,7 +150,7 @@ table joueurs_fifa
 
 	column 'Physique'
 		dataType: double
-		lineageTag: edf59da6-c352-4f59-a74c-ab170075e94b
+		lineageTag: 1336c632-1129-45f1-8253-d710f9977583
 		summarizeBy: none
 		sourceColumn: physic
 
@@ -159,7 +159,7 @@ table joueurs_fifa
 	column 'Cluster'
 		dataType: int64
 		formatString: 0
-		lineageTag: 2d4a3ff8-0cc6-4194-8932-61591c420687
+		lineageTag: b9f826e3-5332-46c5-8fef-d5804760dc73
 		summarizeBy: none
 		sourceColumn: cluster
 
@@ -167,7 +167,7 @@ table joueurs_fifa
 
 	column 'Axe ACP 1'
 		dataType: double
-		lineageTag: 001da7c8-056f-408e-84a7-954fe8507d08
+		lineageTag: c208ebd0-eda9-4ebb-876e-247a20b66278
 		summarizeBy: none
 		sourceColumn: pca_1
 
@@ -175,7 +175,7 @@ table joueurs_fifa
 
 	column 'Axe ACP 2'
 		dataType: double
-		lineageTag: 62eab825-0fca-4c3a-92e5-a553f0ec85e5
+		lineageTag: c243ae3e-8c0a-42a9-9c88-0a2970e42546
 		summarizeBy: none
 		sourceColumn: pca_2
 
@@ -183,7 +183,7 @@ table joueurs_fifa
 
 	column 'Profil'
 		dataType: string
-		lineageTag: a719732f-464c-4475-bc24-3bb16f461ef3
+		lineageTag: 600bc9a0-6468-4fb3-a661-edd22bb85d77
 		summarizeBy: none
 		sourceColumn: profil
 
